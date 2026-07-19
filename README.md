@@ -23,12 +23,6 @@ A modern, professional, and fully responsive Admin Panel for a Movie Ticket Book
 ### View Bookings
 ![View Bookings](screenshots/view-bookings.png)
 
-### Seat Selection
-![Seat Selection](screenshots/seat-selection.png)
-
-### Profile Settings
-![Profile Settings](screenshots/profile-settings.png)
-
 ## 🛠️ Technology Stack
 
 - **Frontend:** HTML5, CSS3 (Vanilla, Custom Properties), JavaScript (Vanilla ES6), FontAwesome Icons.
