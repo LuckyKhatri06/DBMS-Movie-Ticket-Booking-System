@@ -12,6 +12,23 @@ A modern, professional, and fully responsive Admin Panel for a Movie Ticket Book
 - **Profile Customization:** A sleek profile settings modal allows administrators to change their display name and upload a profile picture (with live `FileReader` preview) that persists via the database.
 - **Premium Aesthetics:** A cohesive dark-mode theme featuring glassmorphism elements, CSS transitions, hover micro-animations, and modern typography.
 
+## 📸 Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Add Booking
+![Add Booking](screenshots/add-booking.png)
+
+### View Bookings
+![View Bookings](screenshots/view-bookings.png)
+
+### Seat Selection
+![Seat Selection](screenshots/seat-selection.png)
+
+### Profile Settings
+![Profile Settings](screenshots/profile-settings.png)
+
 ## 🛠️ Technology Stack
 
 - **Frontend:** HTML5, CSS3 (Vanilla, Custom Properties), JavaScript (Vanilla ES6), FontAwesome Icons.
